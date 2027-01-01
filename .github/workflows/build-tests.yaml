@@ -3,6 +3,7 @@ name: Build Tests
 on:
   push:
   pull_request:
+    types: [opened, reopened]
 
 concurrency:
   group: build-test-${{ github.event.pull_request.number || github.ref_name }}
